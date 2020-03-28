@@ -1,8 +1,8 @@
 langkah-langkah 
 1.Tekan windows+R dan ketikkan CMD
 2.ketikkan npm install -g @angular/cli
-3.kemudian ketikkan yes agar mengetahui
-4.kemudian mengetikkan node -v dan npm -v 
+3.kemudian ketikkan yes 
+4.kemudian mengetikkan node -v dan npm -v untuk mengetahui versinya.
 5.selanjutnya membuat new folder pada cmd dengan mengetikkan ng tekweb1800016102
 6. selanjutnya pilih css dan enter, tunggu sampai proses selesai.
 7.kemudian ketik cd tekweb18000016102 dan enter
